@@ -1,0 +1,8 @@
+# Ignore buildozer and build files
+.buildozer/
+bin/
+*.apk
+*.pyc
+__pycache__/
+sg_build_env/
+myenv/
